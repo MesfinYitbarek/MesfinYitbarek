@@ -18,12 +18,8 @@
 
 ### About Me
 
-I'm a full-stack engineer focused on turning complex business problems into clean, reliable web applications. My recent work has centered on production-grade SaaS — including a multi-portal SACCO (financial cooperative) platform, e-commerce systems, and project/task management tools — built with **TypeScript, React, Next.js, and Node.js**.
+I'm a full-stack developer focused on turning complex business problems into clean, reliable web applications. 
 
-- Currently building **[Zemen SACCO Platform](https://github.com/MesfinYitbarek/zemen-sacco-platform)** — a multi-portal banking/co-op system (Admin, SACCO, Teller, Member portals)
-- Deepening my skills in **system design, testing, and performance**
-- Open to collaborating on **full-stack web projects and open source**
-- Ask me about **React, Next.js, TypeScript, Node.js, MongoDB, Prisma, Tailwind CSS**
 - Reach me at **mesfinyitbarek55@gmail.com**
 
 ---
@@ -65,18 +61,6 @@ I'm a full-stack engineer focused on turning complex business problems into clea
 
 ---
 
-### Featured Projects
-
-| Project | Description | Stack |
-|---|---|---|
-| **[Zemen SACCO Platform](https://github.com/MesfinYitbarek/zemen-sacco-platform)** | Multi-portal SACCO (financial cooperative) system with Admin, SACCO, Teller, and Member portals. | Next.js · TypeScript · Prisma |
-| **[Mesfin Portfolio](https://mesfin-portfolio-chi.vercel.app)** | Personal portfolio site showcasing selected work and experience. | React · Tailwind · Vercel |
-| **[Project Task Management](https://github.com/MesfinYitbarek/project-task-management)** | Team task & project tracking app with auth, boards, and assignments. | Next.js · TypeScript |
-| **[Tesfish E‑Commerce](https://github.com/MesfinYitbarek/tesfish-platform)** | End‑to‑end e‑commerce platform with product catalog, cart, and orders. | TypeScript · Next.js |
-| **[Graph Algorithms (C++)](https://github.com/MesfinYitbarek/Graph-Data-Structure-and-Shortest-Path-Algotithms-in-C-)** | Graph data structure with Dijkstra and Bellman‑Ford implementations and performance analysis. | C++ |
-
----
-
 ### GitHub Stats
 
 <p align="center">
@@ -92,8 +76,6 @@ I'm a full-stack engineer focused on turning complex business problems into clea
 
 ### Let's Connect
 
-- Portfolio — https://mesfin-portfolio-chi.vercel.app
 - Email — mesfinyitbarek55@gmail.com
 - GitHub — https://github.com/MesfinYitbarek
 
-<sub>⭐ If you find my work useful, consider starring a repo — it really helps.</sub>
